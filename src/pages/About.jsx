@@ -11,16 +11,16 @@ export default function About() {
             className="w-full h-full object-cover"
           />
         </div>
-        
+
         {/* Text Section */}
         <div className="flex-1 text-center md:text-left space-y-6">
           <h1 className="text-4xl md:text-5xl font-extrabold text-blue-500 animate-fade-in">
             Hossein Miri
           </h1>
           <p className="text-gray-300 text-lg md:text-xl leading-relaxed animate-slide-in-left">
-            Founder of this site. Passionate about web development and creating interactive,
-            modern, and engaging digital experiences. Skilled in frontend, backend, and UI/UX design,
-            bringing ideas to life with clean and responsive designs.
+            Founder of this site. Passionate about web development and creating
+            interactive, modern, and engaging digital experiences. Skilled in
+            frontend bringing ideas to life with clean and responsive designs.
           </p>
           <div className="flex justify-center md:justify-start gap-4 animate-fade-in-delay">
             <button className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg shadow-lg transition-all transform hover:scale-105">
@@ -41,26 +41,41 @@ export default function About() {
           </h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 animate-fade-in-up children:transition-all children:cursor-default">
             <div className="bg-zinc-900 p-6 rounded-xl shadow-2xl hover:shadow-blue-500/50 transition-shadow transform hover:-translate-y-2">
-              <h3 className="text-xl font-semibold text-blue-400 mb-2">Modern Dark Mode</h3>
-              <p className="text-gray-300">Beautiful, sleek, and eye-friendly dark designs for the modern web.</p>
+              <h3 className="text-xl font-semibold text-blue-400 mb-2">
+                Modern Dark Mode
+              </h3>
+              <p className="text-gray-300">
+                Beautiful, sleek, and eye-friendly dark designs for the modern
+                web.
+              </p>
             </div>
             <div className="bg-zinc-900 p-6 rounded-xl shadow-2xl hover:shadow-pink-500/50 transition-shadow transform hover:-translate-y-2">
-              <h3 className="text-xl font-semibold text-pink-400 mb-2">Responsive Design</h3>
-              <p className="text-gray-300">Looks perfect on all devices: mobile, tablet, and desktop.</p>
+              <h3 className="text-xl font-semibold text-pink-400 mb-2">
+                Responsive Design
+              </h3>
+              <p className="text-gray-300">
+                Looks perfect on all devices: mobile, tablet, and desktop.
+              </p>
             </div>
             <div className="bg-zinc-900 p-6 rounded-xl shadow-2xl hover:shadow-purple-500/50 transition-shadow transform hover:-translate-y-2">
-              <h3 className="text-xl font-semibold text-purple-400 mb-2">High Performance</h3>
-              <p className="text-gray-300">Optimized for speed and smooth interaction across the site.</p>
+              <h3 className="text-xl font-semibold text-purple-400 mb-2">
+                High Performance
+              </h3>
+              <p className="text-gray-300">
+                Optimized for speed and smooth interaction across the site.
+              </p>
             </div>
             <div className="bg-zinc-900 p-6 rounded-xl shadow-2xl hover:shadow-teal-500/50 transition-shadow transform hover:-translate-y-2">
-              <h3 className="text-xl font-semibold text-teal-400 mb-2">Engaging UI</h3>
-              <p className="text-gray-300">Interactive and fun interfaces that users love to navigate.</p>
+              <h3 className="text-xl font-semibold text-teal-400 mb-2">
+                Engaging UI
+              </h3>
+              <p className="text-gray-300">
+                Interactive and fun interfaces that users love to navigate.
+              </p>
             </div>
           </div>
         </div>
       </div>
-
-
     </div>
   );
 }

@@ -1,8 +1,11 @@
-import { BiCode, BiHome,BiNews } from "react-icons/bi";
+import { BiHome } from "react-icons/bi";
 import { GiHelp } from "react-icons/gi";
 import { CgShoppingCart } from "react-icons/cg";
+import { GrGithub } from "react-icons/gr";
+import { useNavigate } from "react-router-dom";
 
 export default function Dock() {
+  const navigate = useNavigate();
   return (
     <div
       className="md:hidden sticky bottom-0 left-0 right-0 mx-auto px-2 py-3 
@@ -12,16 +15,20 @@ export default function Dock() {
         hover:children:text-hover children:rounded-full children:p-2
        "
     >
-      <div>
+      <div onClick={() => navigate("/home")}>
         <BiHome />
       </div>
-      <div>
+      <div onClick={() => navigate("/about")}>
         <GiHelp />
       </div>
-      <div>
-        <BiCode />
+      <div
+        onClick={() =>
+          (document.location.href = "https://github.com/HosseinMiri2007")
+        }
+      >
+        <GrGithub />
       </div>
-      <div>
+      <div onClick={() => navigate("/")}>
         <CgShoppingCart />
       </div>
     </div>

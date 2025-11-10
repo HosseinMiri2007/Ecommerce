@@ -1,6 +1,6 @@
 import { useParams } from "react-router-dom";
 import { useProducts } from "../context/Api";
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { useCart } from "../context/Cart";
 
 export default function ProductDetail() {
@@ -36,7 +36,7 @@ export default function ProductDetail() {
             ))}
           </div>
         </div>
-          
+
         {/* RIGHT: Details */}
         <div className="lg:w-1/2 flex flex-col justify-between">
           <div className="flex flex-col gap-4">
